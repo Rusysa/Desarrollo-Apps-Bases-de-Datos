@@ -1,3 +1,5 @@
 console.log("Hola mundo");
+PORT = process.env.PORT;
+console.log(PORT);
 
-let X = 7;
+console.log(process.cwd());
